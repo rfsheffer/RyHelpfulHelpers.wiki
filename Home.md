@@ -13,7 +13,7 @@ A free MIT licensed native and blueprint helper library for solving common probl
 * Async Asset loading
 
 ### Editor function libraries related to:
-* Dialogs (Message, File load and save, object details)
+* [Dialogs (Message, File load and save, object details)](https://github.com/rfsheffer/RyansUE4Helpers/wiki/Dialog-Helpers)
 * Worlds and Levels
 * Notifications
 * Meshes

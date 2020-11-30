@@ -20,5 +20,6 @@ A free MIT licensed native and blueprint helper library for solving common probl
 * Sound
 * UMG Widgets
 * Blueprints
+* Animation
 
 See the sub pages to see some examples of the library functions included.

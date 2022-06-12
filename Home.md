@@ -1,6 +1,5 @@
-## Ryans UE4 Helpers
+## Ryan's Helpful Helpers
 
-A free MIT licensed native and blueprint helper library for solving common problems during Unreal Engine 4 project development.
 
 ### Runtime function libraries related to:
 * File System Operations

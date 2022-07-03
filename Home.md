@@ -7,6 +7,13 @@ This plugin will soon be on the Unreal Marketplace but can be installed into Unr
 * Run your project, Unreal should ask you if you want to build the plugin, say Yes.
 * The plugin should be successfully installed into your project
 
+### Finding functions in runtime blueprints
+Type "RyRuntime" into the blueprint search window and all functions related to this plugins runtime extensions will be shown:
+[[https://github.com/rfsheffer/RyansUE4HelpersImages/blob/main/General/FindRuntime.png|alt=Runtime functions]]
+### Finding functions in editor blueprints
+Type "RyEditor" into the blueprint search window and all functions related to this plugins editor extensions will be shown:
+[[https://github.com/rfsheffer/RyansUE4HelpersImages/blob/main/General/FindEditor.png|alt=Editor functions]]
+
 ### Components
 * [Line Batch Component](https://github.com/rfsheffer/RyHelpfulHelpers/wiki/Line-Batch-Component)
 

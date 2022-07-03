@@ -1,5 +1,9 @@
-## Ryan's Helpful Helpers
-
+This plugin will soon be on the Unreal Marketplace but can be installed into Unreal C++ projects or "from source" engine builds.
+### Steps to install from this repo
+* In your projects folder ensure there is a "Plugins" folder
+* Clone this repo into the "Plugins" folder, the folder should be called "RyHelpfulHelpers"
+* Run your project, Unreal should ask you if you want to build the plugin, say Yes.
+* The plugin should be successfully installed into your project
 
 ### Runtime function libraries related to:
 * File System Operations

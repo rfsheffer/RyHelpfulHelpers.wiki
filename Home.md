@@ -19,7 +19,7 @@ Type "RyEditor" into the blueprint search window and all functions related to th
 
 ### Runtime function libraries related to:
 * [File System Operations](https://github.com/rfsheffer/RyHelpfulHelpers/wiki/File-System-Operations)
-* UObjects
+* [UObjects ](https://github.com/rfsheffer/RyHelpfulHelpers/wiki/UObjects)
 * Animation
 * [Math](https://github.com/rfsheffer/RyHelpfulHelpers/wiki/Math)
 * Worlds and Levels

@@ -43,4 +43,13 @@ Type "RyEditor" into the blueprint search window and all functions related to th
 * Blueprints
 * Animation
 
-See the sub-pages to see some examples of the library functions included.
+### Future Feature Development
+* File Load to String / Bytes
+* JSON String to Struct, struct to JSON string
+* JSON object and manipulation
+* Struct/Object to INI
+* INI to Struct/Object
+
+Visit us on [discord](https://discord.com/invite/zBXM6VC4r8) to request features, report bugs, or get general support.
+
+See the sub-pages to see some examples of the library functions included. Documentation is being improved over time.

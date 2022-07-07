@@ -1,6 +1,12 @@
 # Ryan's Helpful Helpers Wiki
 
-This plugin will soon be on the Unreal Marketplace but can be installed into Unreal C++ projects or "from source" engine builds.
+### Steps to install from the marketplace
+* Add the plugin from the marketplace [here](https://www.unrealengine.com/marketplace/en-US/product/ryan-s-helpful-helpers)
+* Install it to a supported engine
+* Load your project which is part of that engine
+* Open the Plugins window (Edit->Plugins in UE4) / (Tools->Plugins in UE5)
+* Search for "Ryan's helpful helpers" and activate the plugin with the checkbox
+
 ### Steps to install from this repo
 * In your projects folder ensure there is a "Plugins" folder
 * Clone this repo into the "Plugins" folder, the folder should be called "RyHelpfulHelpers"

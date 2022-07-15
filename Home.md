@@ -49,6 +49,7 @@ Type "RyEditor" into the blueprint search window and all functions related to th
 * JSON object and manipulation
 * Struct/Object to INI
 * INI to Struct/Object
+* Array extensions such as sorting functions
 
 Visit us on [discord](https://discord.com/invite/zBXM6VC4r8) to request features, report bugs, or get general support.
 

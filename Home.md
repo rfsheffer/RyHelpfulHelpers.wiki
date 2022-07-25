@@ -44,6 +44,7 @@ Type "RyEditor" into the blueprint search window and all functions related to th
 * Animation
 
 ### Future Feature Development
+* Move the Dialog functions to the runtime module for desktop developers
 * File Load to String / Bytes
 * JSON String to Struct, struct to JSON string
 * JSON object and manipulation
